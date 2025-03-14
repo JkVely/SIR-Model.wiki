@@ -12,7 +12,7 @@ Este proyecto implementa una simulación del modelo epidemiológico SIR (Suscept
 - **[Modelo SIR](Modelo-SIR)**: Descripción detallada del modelo SIR, incluyendo fórmulas y cálculos.
 - **[Guía de Usuario](Guia-de-Usuario)**: Instrucciones sobre cómo instalar y usar la aplicación.
 - **[Contribuciones](Contribuciones)**: Información sobre cómo contribuir al proyecto.
-- **[Guia de instalacion](../Intall Guide)**: Guia para la instalascion del repo
+- **[Guia de instalacion](../Intall-Guide)**: Guia para la instalascion del repo
 
 ## Enlaces Útiles
 - [Repositorio del Proyecto](https://github.com/JkVely/SIR-Model)
